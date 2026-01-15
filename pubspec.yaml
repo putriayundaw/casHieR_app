@@ -1,0 +1,40 @@
+name: cashier_app
+description: "A Flutter project for cashier app."
+
+environment:
+  sdk: "^3.8.1" # Memastikan Dart SDK mendukung null safety
+
+dependencies:
+  cached_network_image: ^3.4.1
+  canvas_map: ^0.0.2
+   cupertino_icons: ^1.0.8
+  flutter:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+  get: ^4.7.3
+  get_storage: ^2.1.1
+  iconsax: ^0.0.8
+  image_picker: ^1.2.1
+  intl: ^0.20.2
+  open_file: ^3.5.11
+  path: ^1.9.1
+  path_provider: ^2.1.5
+  pdf: ^3.11.3
+  permission_handler: ^12.0.1
+  printing: ^5.14.2
+  share_plus: ^12.0.1
+  snackbar: ^1.0.2
+  supabase_flutter: ^2.12.0
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+flutter_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon/app_icon.png"
